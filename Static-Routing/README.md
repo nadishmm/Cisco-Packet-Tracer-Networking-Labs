@@ -8,11 +8,19 @@ The network consists of four separate LANs, each connected to its respective rou
 
 Static routing is configured manually on each router to determine the paths through which data packets must travel to reach remote networks.
 
-The objective of this project is to understand how routers communicate with each other and how static routes enable communication between multiple geographically or logically separated networks.
+The objective of this project is to understand how routers communicate with each other and how static routes enable communication between multiple networks.
 
 **Note:** The uploaded `.pkt` file contains the actual network topology, device arrangement, IP addressing scheme, and router configurations used in this project.
 
-## 2. Technologies and Concepts Used
+## 2. Network Topology
+
+The network contains four separate LANs interconnected through four routers using serial links.
+
+Each router provides connectivity to its respective LAN. Static routes are configured to enable communication between remote networks.
+
+The exact device arrangement, connections, and IP addressing scheme can be inspected in the uploaded Cisco Packet Tracer file.
+
+## 3. Technologies and Concepts Used
 
 - Cisco Packet Tracer
 - IPv4 Addressing
@@ -26,11 +34,12 @@ The objective of this project is to understand how routers communicate with each
 - Routing Tables
 - Network Connectivity Testing
 
-## 3. Network Implementation
+## 4. Network Implementation
 
 The network was designed and configured using the following approach:
 
 ### LAN Configuration
+
 - Created four separate Local Area Networks.
 - Connected the end devices in each LAN through network switches.
 - Connected each LAN to its respective router.
@@ -38,6 +47,7 @@ The network was designed and configured using the following approach:
 - Configured the appropriate default gateway for each device.
 
 ### Router Configuration
+
 - Configured the router interfaces connected to the LANs.
 - Assigned IP addresses to the router's LAN interfaces.
 - Configured serial interfaces to establish connections between routers.
@@ -62,7 +72,7 @@ ip route [destination-network] [subnet-mask] [next-hop-ip]
 
 Each router was configured with the necessary routes to reach networks that were not directly connected to it.
 
-## 4. Important Cisco IOS Commands Used
+## 5. Important Cisco IOS Commands Used
 
 | Command | Purpose |
 |---|---|
@@ -78,7 +88,7 @@ Each router was configured with the necessary routes to reach networks that were
 | `show running-config` | View the active device configuration |
 | `ping` | Test network connectivity |
 
-## 5. Verification and Testing
+## 6. Verification and Testing
 
 After completing the configuration, the network was tested to verify connectivity between different LANs.
 
@@ -90,9 +100,9 @@ The following verification methods were used:
 - Tested communication between devices in different LANs using the `ping` command.
 - Verified end-to-end connectivity across the interconnected networks.
 
-## 6. Project Outcome
+## 7. Project Outcome
 
-Successfully implemented static routing across four interconnected LANs using Cisco routers and serial connections.
+Implemented static routing across four interconnected LANs using Cisco routers and serial connections.
 
 Configured routers to forward packets to remote destination networks using manually defined static routes.
 
@@ -104,10 +114,21 @@ This project provided practical experience in:
 - Configuring and verifying static routes.
 - Troubleshooting network connectivity issues.
 
-## 7. Project File
+## 8. Project Files
 
 The complete Cisco Packet Tracer project is included in this repository.
 
 **File:** `Static-Routing.pkt`
 
-The Packet Tracer file can be opened in Cisco Packet Tracer to inspect the actual network topology, device connections, IP addressing, interface configurations, and static routing configuration.
+The Packet Tracer file can be opened in Cisco Packet Tracer to inspect:
+
+- Actual network topology.
+- Device connections and arrangement.
+- IP addressing configuration.
+- Router interface configurations.
+- Static routing configurations.
+
+## 9. Tools Used
+
+- **Cisco Packet Tracer** – Network design, configuration, simulation, and connectivity testing.
+
